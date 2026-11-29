@@ -6,21 +6,21 @@
  * ============================================================
  */
 const PORTFOLIO = {
-  name: "nanasaikou",                 // [Replace with your real name]
-  role: "Student Developer · Machine Learning & Web",
+  name: "Nur Hanan Sihombing",
+  role: "Applied AI Student @ Temasek Polytechnic",
   tagline:
     "I build data-driven apps and websites — from machine learning models that predict real outcomes to collaborative web experiences.",
-  location: "[Your City, Country]",
+  location: "Singapore",
   resumeUrl: "",                      // optional: link to a PDF resume
 
   about: [
-    "Hi! I'm a student developer who enjoys turning data and ideas into working products. I'm especially interested in machine learning, data analysis and building clean, usable web applications.",
-    "[Add a few sentences about yourself — your school/course, what you're studying, what you're passionate about, and what kind of opportunities you're looking for.]",
+    "Hi! I'm Nur Hanan Sihombing, an Applied Artificial Intelligence student at Temasek Polytechnic. I enjoy turning data and ideas into working products, from machine learning models that make real predictions to clean, usable web applications.",
+    "At school I've trained and tuned ML models, worked on team projects, and deployed apps people can actually use. I'm always looking for chances to learn more and to apply AI to real-world problems.",
   ],
   facts: [
+    { label: "Studying", value: "Applied AI" },
+    { label: "School", value: "Temasek Polytechnic" },
     { label: "Focus", value: "ML & Web Dev" },
-    { label: "Studying", value: "[Your Course]" },
-    { label: "Based in", value: "[Your City]" },
   ],
 
   skills: [
@@ -75,11 +75,12 @@ const PORTFOLIO = {
       ],
     },
     {
-      title: "[Course Name]",
-      org: "[School / Institution]",
-      period: "[YYYY – YYYY]",
+      title: "Diploma in Applied Artificial Intelligence",
+      org: "Temasek Polytechnic",
+      period: "[YYYY – Present]",
       points: [
-        "[Relevant modules, e.g. Machine Learning for Developers]",
+        "Coursework in machine learning, data analysis and AI application development",
+        "Built and deployed an airline passenger satisfaction predictor (96.2% accuracy) as a Streamlit web app",
         "[GPA, awards or honours]",
       ],
     },
