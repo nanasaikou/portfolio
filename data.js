@@ -54,6 +54,7 @@ const PORTFOLIO = {
       tags: ["JavaScript", "Express.js", "MySQL", "Web Development", "2026"],
       repo: "",
       live: "",
+      images: ["images/pet-adoption.jpg"],
     },
     {
       title: "NutriSnap: AWS Food Recognition Web App",
