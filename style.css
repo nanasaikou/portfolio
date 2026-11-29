@@ -120,8 +120,8 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--border); max-wi
 
 /* Timeline */
 .timeline { list-style: none; margin: 0; padding: 0 0 0 24px; border-left: 2px solid var(--border); }
-.timeline li { position: relative; margin-bottom: 28px; }
-.timeline li::before {
+.timeline > li { position: relative; margin-bottom: 28px; }
+.timeline > li::before {
   content: ""; position: absolute; left: -32px; top: 28px; width: 12px; height: 12px;
   border-radius: 50%; background: var(--accent); box-shadow: 0 0 0 4px var(--accent-soft);
 }
@@ -129,7 +129,10 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--border); max-wi
 .timeline h3 { margin: 0; font-size: 1.1rem; }
 .timeline .org { color: var(--accent); font-weight: 600; margin: 2px 0 10px; }
 .timeline .period { color: var(--muted); font-size: .88rem; }
-.timeline ul { margin: 0; padding-left: 20px; color: var(--muted); }
+.timeline ul { margin: 0; padding-left: 20px; color: var(--muted); list-style: disc; }
+.timeline ul li { margin-bottom: 6px; padding-left: 4px; }
+.timeline ul li:last-child { margin-bottom: 0; }
+.timeline ul li::marker { color: var(--accent); }
 
 /* Activities */
 .activities-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }

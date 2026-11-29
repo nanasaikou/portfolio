@@ -20,7 +20,6 @@ const PORTFOLIO = {
   facts: [
     { label: "Studying", value: "Applied AI (Year 2)" },
     { label: "School", value: "Temasek Polytechnic" },
-    { label: "CGPA", value: "3.1" },
     { label: "Languages", value: "English, Malay, Indonesian, Japanese" },
   ],
 
@@ -96,7 +95,6 @@ const PORTFOLIO = {
       org: "Temasek Polytechnic",
       period: "Apr 2025 – May 2028",
       points: [
-        "CGPA: 3.1",
         "Relevant modules: Python programming, machine learning, deep learning and object recognition, natural language processing, data analysis, web development, databases, cloud computing, and robotic process automation (RPA)",
       ],
     },
