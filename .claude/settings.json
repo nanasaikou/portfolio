@@ -1,9 +1,0 @@
-{
-  "permissions": {
-    "allow": [
-      "PowerShell(gh api user --jq '{login,name,bio,location,blog,html_url}')",
-      "PowerShell(gh repo list --limit 50 --json name --jq '.[].name')",
-      "PowerShell(gh repo list --limit 50 --json name,description,primaryLanguage,url,homepageUrl,updatedAt; gh api repos/nanasaikou/airline-passenger-satisfaction-prediction-app/readme --jq .content | % { [Text.Encoding]::UTF8.GetString\\([Convert]::FromBase64String\\(\\($_ -replace '\\\\s',''\\)\\)\\) } | Select-Object -First 40)"
-    ]
-  }
-}
