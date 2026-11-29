@@ -74,7 +74,7 @@ const PORTFOLIO = {
         "A collaborative web app where friends can build and share an anime watch list together.",
       tags: ["JavaScript", "HTML", "CSS"],
       repo: "https://github.com/nanasaikou/anime-website",
-      live: "",
+      live: "https://soralist.onrender.com/",
     },
   ],
 
