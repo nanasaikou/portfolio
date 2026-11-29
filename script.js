@@ -15,7 +15,7 @@
   if (d.resumeUrl) {
     document.querySelector(".hero-cta").insertAdjacentHTML(
       "beforeend",
-      `<a href="${esc(d.resumeUrl)}" class="btn" target="_blank" rel="noopener">Résumé (PDF)</a>`
+      `<a href="${esc(d.resumeUrl)}" class="btn" target="_blank" rel="noopener">Resume (PDF)</a>`
     );
   }
 
@@ -23,7 +23,7 @@
   $("aboutText").innerHTML = d.about.map((p) => `<p>${esc(p)}</p>`).join("");
   $("facts").innerHTML =
     d.facts.map((f) => `<div class="card fact"><span>${esc(f.label)}</span><strong>${esc(f.value)}</strong></div>`).join("") +
-    (d.resumeUrl ? `<a class="btn primary" href="${esc(d.resumeUrl)}" target="_blank" rel="noopener">Download résumé</a>` : "");
+    (d.resumeUrl ? `<a class="btn primary" href="${esc(d.resumeUrl)}" target="_blank" rel="noopener">Download resume</a>` : "");
 
   // Skills
   $("skillsGrid").innerHTML = d.skills
@@ -121,7 +121,7 @@
   if (c.email) socials.push(`<a class="btn" href="mailto:${esc(c.email)}">✉ ${esc(c.email)}</a>`);
   if (c.github) socials.push(`<a class="btn" href="${esc(c.github)}" target="_blank" rel="noopener">GitHub ↗</a>`);
   if (c.linkedin) socials.push(`<a class="btn" href="${esc(c.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>`);
-  if (d.resumeUrl) socials.push(`<a class="btn" href="${esc(d.resumeUrl)}" target="_blank" rel="noopener">Résumé (PDF) ↗</a>`);
+  if (d.resumeUrl) socials.push(`<a class="btn" href="${esc(d.resumeUrl)}" target="_blank" rel="noopener">Resume (PDF) ↗</a>`);
   $("socials").innerHTML = socials.join("");
 
   $("contactForm").addEventListener("submit", (ev) => {
