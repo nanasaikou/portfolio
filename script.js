@@ -45,8 +45,8 @@
     )
     .join("");
 
-  // Experience
-  $("timeline").innerHTML = d.experience
+  // Education & Experience
+  const timeline = (items) => items
     .map(
       (e) => `<li class="card">
         <div class="head"><h3>${esc(e.title)}</h3><span class="period mono">${esc(e.period)}</span></div>
@@ -55,6 +55,8 @@
       </li>`
     )
     .join("");
+  $("educationTimeline").innerHTML = timeline(d.education);
+  $("timeline").innerHTML = timeline(d.experience);
 
   // Activities
   $("activitiesGrid").innerHTML = d.activities

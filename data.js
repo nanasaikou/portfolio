@@ -91,14 +91,6 @@ const PORTFOLIO = {
       ],
     },
     {
-      title: "Diploma in Applied Artificial Intelligence",
-      org: "Temasek Polytechnic",
-      period: "Apr 2025 – May 2028",
-      points: [
-        "Relevant modules: Python programming, machine learning, deep learning and object recognition, natural language processing, data analysis, web development, databases, cloud computing, and robotic process automation (RPA)",
-      ],
-    },
-    {
       title: "Private Tutor",
       org: "Self-employed",
       period: "Feb 2025 – May 2025",
@@ -116,6 +108,18 @@ const PORTFOLIO = {
         "Assisted with daily bakery operations, including food preparation, product handling, and cleanliness for opening and closing",
         "Followed instructions and workplace procedures to complete tasks efficiently",
         "Worked with team members to support daily operations in a fast-paced environment",
+      ],
+    },
+  ],
+
+  education: [
+    {
+      title: "Diploma in Applied Artificial Intelligence",
+      org: "Temasek Polytechnic",
+      period: "Apr 2025 – May 2028",
+      points: [
+        "Relevant modules: Python programming, machine learning, deep learning and object recognition, natural language processing, data analysis, web development, databases, cloud computing, and robotic process automation (RPA)",
+        "CCA: Japanese Cultural Group",
       ],
     },
     {
