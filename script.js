@@ -12,6 +12,12 @@
   $("heroTagline").textContent = d.tagline;
   $("footName").textContent = d.name;
   $("year").textContent = new Date().getFullYear();
+  if (d.resumeUrl) {
+    document.querySelector(".hero-cta").insertAdjacentHTML(
+      "beforeend",
+      `<a href="${esc(d.resumeUrl)}" class="btn" target="_blank" rel="noopener">Résumé (PDF)</a>`
+    );
+  }
 
   // About
   $("aboutText").innerHTML = d.about.map((p) => `<p>${esc(p)}</p>`).join("");
@@ -68,6 +74,7 @@
   if (c.email) socials.push(`<a class="btn" href="mailto:${esc(c.email)}">✉ ${esc(c.email)}</a>`);
   if (c.github) socials.push(`<a class="btn" href="${esc(c.github)}" target="_blank" rel="noopener">GitHub ↗</a>`);
   if (c.linkedin) socials.push(`<a class="btn" href="${esc(c.linkedin)}" target="_blank" rel="noopener">LinkedIn ↗</a>`);
+  if (d.resumeUrl) socials.push(`<a class="btn" href="${esc(d.resumeUrl)}" target="_blank" rel="noopener">Résumé (PDF) ↗</a>`);
   $("socials").innerHTML = socials.join("");
 
   $("contactForm").addEventListener("submit", (ev) => {

@@ -2,41 +2,71 @@
  * ============================================================
  *  EDIT THIS FILE TO UPDATE YOUR PORTFOLIO
  *  Everything on the site is generated from the data below.
- *  Anything in [square brackets] is a placeholder — replace it.
  * ============================================================
  */
 const PORTFOLIO = {
   name: "Nur Hanan Sihombing",
   role: "Applied AI Student @ Temasek Polytechnic",
   tagline:
-    "I build data-driven apps and websites — from machine learning models that predict real outcomes to collaborative web experiences.",
+    "Year 2 Applied Artificial Intelligence student passionate about AI, robotics and hands-on tech: building machine learning models, web apps, mobile apps and cloud solutions.",
   location: "Singapore",
-  resumeUrl: "",                      // optional: link to a PDF resume
+  resumeUrl: "Nur_Hanan_Sihombing_Resume.pdf",
 
   about: [
-    "Hi! I'm Nur Hanan Sihombing, an Applied Artificial Intelligence student at Temasek Polytechnic. I enjoy turning data and ideas into working products, from machine learning models that make real predictions to clean, usable web applications.",
-    "At school I've trained and tuned ML models, worked on team projects, and deployed apps people can actually use. I'm always looking for chances to learn more and to apply AI to real-world problems.",
+    "Hi! I'm Nur Hanan Sihombing, a Year 2 Applied Artificial Intelligence student at Temasek Polytechnic with a strong interest in AI, robotics, and hands-on technology development.",
+    "Through my academic projects I've applied programming, machine learning, web development, databases, cloud computing and automation, and I love exploring how software and intelligent systems can be used to build practical, creative solutions.",
+    "I'm a proactive learner with strong problem-solving, critical-thinking and teamwork skills, and I'm eager to contribute to real-world technology projects during an internship.",
   ],
   facts: [
-    { label: "Studying", value: "Applied AI" },
+    { label: "Studying", value: "Applied AI (Year 2)" },
     { label: "School", value: "Temasek Polytechnic" },
-    { label: "Focus", value: "ML & Web Dev" },
+    { label: "CGPA", value: "3.1" },
+    { label: "Languages", value: "English, Malay, Indonesian, Japanese" },
   ],
 
   skills: [
-    { group: "Languages", items: ["Python", "JavaScript", "HTML", "CSS", "SQL"] },
-    { group: "Machine Learning & Data", items: ["scikit-learn", "pandas", "NumPy", "Random Forest", "Model Tuning", "Data Visualisation"] },
-    { group: "Web & Tools", items: ["Streamlit", "Git & GitHub", "Vercel", "VS Code", "Jupyter"] },
-    { group: "Soft Skills", items: ["Teamwork", "Problem Solving", "Communication", "Presenting"] },
+    { group: "Programming Languages", items: ["Python", "Dart", "JavaScript", "HTML", "CSS"] },
+    { group: "AI & Machine Learning", items: ["Machine Learning", "Classification", "Clustering", "Feature Engineering", "Model Evaluation"] },
+    { group: "Data Analytics", items: ["Pandas", "KNIME", "Power BI", "Data Preprocessing", "Data Visualisation"] },
+    { group: "Web & Database", items: ["Express.js", "SQL", "MySQL", "REST APIs", "CRUD Operations"] },
+    { group: "Mobile Development", items: ["Flutter", "Dart"] },
+    { group: "Cloud Computing", items: ["AWS Lambda", "Amazon S3", "Amazon Rekognition"] },
+    { group: "Automation", items: ["UiPath Studio", "Robotic Process Automation (RPA)"] },
+    { group: "UI/UX Design", items: ["Interface Design", "Layout Design", "User Flows"] },
+    { group: "Generic Skills", items: ["Problem-Solving & Critical Thinking", "Teamwork & Collaboration", "Communication", "Leadership & Task Coordination", "Time Management", "Adaptability", "Attention to Detail"] },
   ],
 
   projects: [
     {
       title: "Airline Passenger Satisfaction Predictor",
       description:
-        "A Streamlit web app that predicts whether an airline passenger will be satisfied with their flight, so customer-experience teams can step in before they churn. Tuned Random Forest trained on ~104k surveys — 96.2% accuracy and 0.956 F1 on 26k unseen passengers.",
-      tags: ["Python", "scikit-learn", "Streamlit", "Machine Learning"],
+        "Interactive Streamlit website that predicts airline passenger satisfaction and displays prediction probabilities. Preprocessed passenger data, engineered features and compared three classification models, selecting a tuned Random Forest (96.2% accuracy, 0.956 F1 on unseen passengers). Analysed service ratings and flight delays to find what drives satisfaction.",
+      tags: ["Python", "scikit-learn", "Streamlit", "Machine Learning", "2026"],
       repo: "https://github.com/nanasaikou/airline-passenger-satisfaction-prediction-app",
+      live: "",
+    },
+    {
+      title: "Pet Adoption Web Application",
+      description:
+        "Pet adoption website with animal listings and full CRUD functionality. Designed relational database tables, implemented API endpoints to retrieve animal details and images, and built role-based redirection for administrators and regular users.",
+      tags: ["JavaScript", "Express.js", "MySQL", "Web Development", "2026"],
+      repo: "",
+      live: "",
+    },
+    {
+      title: "AWS Food Recognition Web Application",
+      description:
+        "Designed a cloud-based food recognition application architecture on AWS, planning image recognition, serverless processing, image storage and database integration.",
+      tags: ["AWS Rekognition", "AWS Lambda", "Amazon S3", "MySQL", "DynamoDB", "2026"],
+      repo: "",
+      live: "",
+    },
+    {
+      title: "SkillUp E-commerce Mobile App",
+      description:
+        "Developed mobile application screens for an e-commerce skills app in Flutter, using reusable UI components and navigation to organise the shopping experience.",
+      tags: ["Flutter", "Dart", "Mobile Development", "2026"],
+      repo: "",
       live: "",
     },
     {
@@ -47,55 +77,91 @@ const PORTFOLIO = {
       repo: "https://github.com/nanasaikou/anime-website",
       live: "",
     },
-    {
-      title: "MLDP Term 2 Project",
-      description:
-        "Team machine learning project for the Machine Learning for Developers module (Term 2, Apr 2026). [Describe what the project does and your role.]",
-      tags: ["Machine Learning", "Python", "Teamwork"],
-      repo: "https://github.com/nanasaikou/MLDP-C25U01-Apr2026",
-      live: "",
-    },
-    {
-      title: "Hello World",
-      description: "My first deployed website — where my web development journey started.",
-      tags: ["HTML", "Vercel"],
-      repo: "https://github.com/nanasaikou/hello-world",
-      live: "https://hello-world-nine-hazel.vercel.app",
-    },
   ],
 
   experience: [
     {
-      title: "[Job / Internship Title]",
-      org: "[Company or Organisation]",
-      period: "[Mon YYYY – Present]",
+      title: "Part-Time Service Crew",
+      org: "Dabba Street @ White Sands",
+      period: "Mar 2026 – Present",
       points: [
-        "[What you did — start with an action verb]",
-        "[A result or achievement, with numbers if possible]",
+        "Support daily food and beverage operations by assisting customers and handling service tasks",
+        "Work collaboratively with team members to maintain efficient service and a positive customer experience",
+        "Adapt to changing priorities and manage responsibilities in a fast-paced environment",
+        "Assist with morning preparation and closing procedures to ensure smooth daily operations",
       ],
     },
     {
       title: "Diploma in Applied Artificial Intelligence",
       org: "Temasek Polytechnic",
-      period: "[YYYY – Present]",
+      period: "Apr 2025 – May 2028",
       points: [
-        "Coursework in machine learning, data analysis and AI application development",
-        "Built and deployed an airline passenger satisfaction predictor (96.2% accuracy) as a Streamlit web app",
-        "[GPA, awards or honours]",
+        "CGPA: 3.1",
+        "Relevant modules: Python programming, machine learning, deep learning and object recognition, natural language processing, data analysis, web development, databases, cloud computing, and robotic process automation (RPA)",
+      ],
+    },
+    {
+      title: "Private Tutor",
+      org: "Self-employed",
+      period: "Feb 2025 – May 2025",
+      points: [
+        "Provided one-to-one tutoring to a primary school student in English, Mathematics and Science",
+        "Adapted explanations and teaching methods to suit the student's learning needs",
+        "Developed communication, patience and problem-solving skills through individualised learning support",
+      ],
+    },
+    {
+      title: "Part-Time Bakery Assistant",
+      org: "Lavender Bakery @ Jewel",
+      period: "Nov 2024 – Feb 2025",
+      points: [
+        "Assisted with daily bakery operations, including food preparation, product handling, and cleanliness for opening and closing",
+        "Followed instructions and workplace procedures to complete tasks efficiently",
+        "Worked with team members to support daily operations in a fast-paced environment",
+      ],
+    },
+    {
+      title: "GCE O-Levels",
+      org: "Pasir Ris Crest Secondary School",
+      period: "2020 – 2024",
+      points: [
+        "Achieved distinction in Design and Technology",
+        "Senior Patrol Leader, Girl Guides",
       ],
     },
   ],
 
   activities: [
-    { title: "[Club / CCA Name]", role: "[Member / President]", period: "[YYYY – YYYY]", description: "[What you did and what you learned.]" },
-    { title: "[Hackathon / Competition]", role: "[Participant / Winner]", period: "[YYYY]", description: "[Briefly describe the event and your contribution.]" },
-    { title: "[Volunteering]", role: "[Volunteer]", period: "[YYYY]", description: "[The cause and your impact.]" },
+    {
+      title: "Japanese Cultural Group",
+      role: "CCA Member · Temasek Polytechnic",
+      period: "2025 – Present",
+      description: "Took part in Japanese Cultural Group events as my polytechnic CCA, exploring Japanese culture and language with fellow students.",
+    },
+    {
+      title: "Girl Guides",
+      role: "Senior Patrol Leader · Pasir Ris Crest Secondary",
+      period: "2020 – 2024",
+      description: "Led and coordinated my patrol as Senior Patrol Leader, building leadership, teamwork and task-coordination skills.",
+    },
+    {
+      title: "Design & Technology",
+      role: "O-Level Distinction",
+      period: "2024",
+      description: "Achieved a distinction in Design and Technology, reflecting my love for hands-on making and creative problem-solving.",
+    },
+    {
+      title: "Languages",
+      role: "Multilingual",
+      period: "Ongoing",
+      description: "Speak English, Malay, Indonesian and Japanese (fluent in speaking; limited reading and writing in Japanese).",
+    },
   ],
 
   contact: {
-    intro: "Have an opportunity, a project idea, or just want to say hi? My inbox is always open.",
-    email: "",                          // [your email, e.g. you@example.com]
+    intro: "I'm currently looking for internship opportunities in AI and technology. Have an opportunity, a project idea, or just want to say hi? My inbox is always open.",
+    email: "hanannur554@gmail.com",
     github: "https://github.com/nanasaikou",
-    linkedin: "",                       // [your LinkedIn URL]
+    linkedin: "https://www.linkedin.com/in/nur-hanan-sihombing-aa8aaa2a8/",
   },
 };
