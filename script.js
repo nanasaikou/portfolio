@@ -124,18 +124,6 @@
   if (d.resumeUrl) socials.push(`<a class="btn" href="${esc(d.resumeUrl)}" target="_blank" rel="noopener">Resume (PDF) ↗</a>`);
   $("socials").innerHTML = socials.join("");
 
-  $("contactForm").addEventListener("submit", (ev) => {
-    ev.preventDefault();
-    const f = new FormData(ev.target);
-    if (!c.email) {
-      $("formNote").textContent = "Email isn't set up yet — please reach out via GitHub for now.";
-      return;
-    }
-    const subject = encodeURIComponent(`Portfolio message from ${f.get("name")}`);
-    const body = encodeURIComponent(`${f.get("message")}\n\n— ${f.get("name")} (${f.get("email")})`);
-    window.location.href = `mailto:${c.email}?subject=${subject}&body=${body}`;
-    $("formNote").textContent = "Opening your email app…";
-  });
 
   // Theme toggle
   $("themeBtn").addEventListener("click", () => {
