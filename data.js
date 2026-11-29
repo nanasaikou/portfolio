@@ -119,7 +119,7 @@ const PORTFOLIO = {
       period: "Apr 2025 – May 2028",
       points: [
         "Relevant modules: Python programming, machine learning, deep learning and object recognition, natural language processing, data analysis, web development, databases, cloud computing, and robotic process automation (RPA)",
-        "CCA: Japanese Cultural Group",
+        "CCA: Japanese Cultural Group (Cuisine Subcomm Member)",
       ],
     },
     {
@@ -136,21 +136,29 @@ const PORTFOLIO = {
   activities: [
     {
       title: "Japanese Cultural Group",
-      role: "CCA Member · Temasek Polytechnic",
-      period: "2025 – Present",
-      description: "Took part in Japanese Cultural Group events as my polytechnic CCA, exploring Japanese culture and language with fellow students.",
+      role: "CCA Cuisine Subcomm Member · Temasek Polytechnic",
+      period: "2025",
+      description: "",
+      points: [
+        "Japanese Association Annual Summer Festival (Aug 2025): volunteered in event operations, setting up game stalls, assisting with game activities, distributing prizes and managing crowd flow",
+        "Cooking Lesson Facilitator: helped conduct and lead cooking lessons for CCA members, guiding participants and encouraging active participation",
+      ],
+    },
+    {
+      title: "Muslim Converts' Association of Singapore (MCAS)",
+      role: "Volunteer · Japanese Converts Singapore | Sakura",
+      period: "2025 – 2026",
+      description: "",
+      points: [
+        "Iftar Event Volunteer: set up dining areas and distributed food to attendees during the Ramadan Iftar event",
+        "Racial Harmony Day Facilitator (2025 & 2026): represented the Japanese converts community, engaging participants and promoting cultural awareness, understanding and racial harmony",
+      ],
     },
     {
       title: "Girl Guides",
       role: "Senior Patrol Leader · Pasir Ris Crest Secondary",
       period: "2020 – 2024",
       description: "Led and coordinated my patrol as Senior Patrol Leader, building leadership, teamwork and task-coordination skills.",
-    },
-    {
-      title: "Design & Technology",
-      role: "O-Level Distinction",
-      period: "2024",
-      description: "Achieved a distinction in Design and Technology, reflecting my love for hands-on making and creative problem-solving.",
     },
     {
       title: "Languages",

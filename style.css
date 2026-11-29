@@ -139,6 +139,10 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--border); max-wi
 .activity h3 { margin: 0; font-size: 1.05rem; }
 .activity .meta { color: var(--accent); font-size: .88rem; font-weight: 500; margin: 4px 0 10px; }
 .activity p { margin: 0; color: var(--muted); font-size: .95rem; }
+.activity ul { margin: 0; padding-left: 20px; color: var(--muted); font-size: .95rem; list-style: disc; }
+.activity ul li { margin-bottom: 6px; padding-left: 4px; }
+.activity ul li:last-child { margin-bottom: 0; }
+.activity ul li::marker { color: var(--accent); }
 
 /* Contact */
 .contact-intro { color: var(--muted); max-width: 560px; margin: 0 0 28px; }

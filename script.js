@@ -64,7 +64,8 @@
       (a) => `<div class="card activity">
         <h3>${esc(a.title)}</h3>
         <p class="meta">${esc(a.role)} · ${esc(a.period)}</p>
-        <p>${esc(a.description)}</p>
+        ${a.description ? `<p>${esc(a.description)}</p>` : ""}
+        ${a.points ? `<ul>${a.points.map((pt) => `<li>${esc(pt)}</li>`).join("")}</ul>` : ""}
       </div>`
     )
     .join("");
