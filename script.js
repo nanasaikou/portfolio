@@ -31,9 +31,25 @@
     .join("");
 
   // Projects
+  const initials = (t) => t.split(/\s+/).filter((w) => /^[A-Za-z]/.test(w)).slice(0, 2).map((w) => w[0]).join("").toUpperCase();
+  function projectMedia(p) {
+    const imgs = p.images || [];
+    if (!imgs.length) return `<div class="project-media placeholder" aria-hidden="true"><span>${esc(initials(p.title))}</span></div>`;
+    const thumbs = imgs.length > 1
+      ? `<div class="thumbs">${imgs.map((src, i) => `<button class="thumb${i ? "" : " active"}" data-src="${esc(src)}" aria-label="Show screenshot ${i + 1}"><img src="${esc(src)}" alt="" loading="lazy" /></button>`).join("")}</div>`
+      : "";
+    return `<div class="project-media">
+        <button class="media-main" data-src="${esc(imgs[0])}" aria-label="View larger screenshot of ${esc(p.title)}">
+          <img src="${esc(imgs[0])}" alt="Screenshot of ${esc(p.title)}" loading="lazy" />
+        </button>
+        ${thumbs}
+      </div>`;
+  }
+
   $("projectsGrid").innerHTML = d.projects
     .map(
       (p) => `<article class="card project">
+        ${projectMedia(p)}
         <h3>${esc(p.title)}</h3>
         <p>${esc(p.description)}</p>
         ${tags(p.tags)}
@@ -44,6 +60,34 @@
       </article>`
     )
     .join("");
+
+  // Project image switching + lightbox
+  const lightbox = document.createElement("div");
+  lightbox.className = "lightbox";
+  lightbox.hidden = true;
+  lightbox.innerHTML = `<button class="lightbox-close" aria-label="Close">✕</button><img alt="" />`;
+  document.body.appendChild(lightbox);
+  const closeLightbox = () => { lightbox.hidden = true; };
+  lightbox.addEventListener("click", closeLightbox);
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape") closeLightbox(); });
+
+  $("projectsGrid").addEventListener("click", (e) => {
+    const thumb = e.target.closest(".thumb");
+    if (thumb) {
+      const media = thumb.closest(".project-media");
+      const main = media.querySelector(".media-main");
+      main.dataset.src = thumb.dataset.src;
+      main.querySelector("img").src = thumb.dataset.src;
+      media.querySelectorAll(".thumb").forEach((t) => t.classList.toggle("active", t === thumb));
+      return;
+    }
+    const main = e.target.closest(".media-main");
+    if (main) {
+      lightbox.querySelector("img").src = main.dataset.src;
+      lightbox.querySelector("img").alt = main.querySelector("img").alt;
+      lightbox.hidden = false;
+    }
+  });
 
   // Education & Experience
   const timeline = (items) => items

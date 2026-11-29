@@ -2,6 +2,8 @@
  * ============================================================
  *  EDIT THIS FILE TO UPDATE YOUR PORTFOLIO
  *  Everything on the site is generated from the data below.
+ *  Project pictures: put them in the images/ folder and list them
+ *  in that project's `images: [...]` array (first one is the cover).
  * ============================================================
  */
 const PORTFOLIO = {
@@ -43,6 +45,7 @@ const PORTFOLIO = {
       tags: ["Python", "scikit-learn", "Streamlit", "Machine Learning", "2026"],
       repo: "https://github.com/nanasaikou/airline-passenger-satisfaction-prediction-app",
       live: "",
+      images: ["images/airline-1.jpg", "images/airline-2.jpg"],
     },
     {
       title: "Pet Adoption Web Application",
@@ -53,9 +56,9 @@ const PORTFOLIO = {
       live: "",
     },
     {
-      title: "AWS Food Recognition Web Application",
+      title: "NutriSnap: AWS Food Recognition Web App",
       description:
-        "Designed a cloud-based food recognition application architecture on AWS, planning image recognition, serverless processing, image storage and database integration.",
+        "Cloud-based meal tracker: upload a photo of your food and AWS Rekognition Custom Labels identifies it, then shows calories, protein, carbs, sugar, fat and sodium. Tracks daily intake against goals and keeps an editable meal history, using serverless processing, S3 image storage and database integration.",
       tags: ["AWS Rekognition", "AWS Lambda", "Amazon S3", "MySQL", "DynamoDB", "2026"],
       repo: "",
       live: "",
@@ -75,6 +78,7 @@ const PORTFOLIO = {
       tags: ["JavaScript", "HTML", "CSS"],
       repo: "https://github.com/nanasaikou/anime-website",
       live: "https://soralist.onrender.com/",
+      images: ["images/soralist.jpg"],
     },
   ],
 
