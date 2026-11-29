@@ -62,6 +62,7 @@ const PORTFOLIO = {
       tags: ["AWS Rekognition", "AWS Lambda", "Amazon S3", "MySQL", "DynamoDB", "2026"],
       repo: "",
       live: "",
+      images: ["images/nutrisnap-history.jpg"],
     },
     {
       title: "SkillUp E-commerce Mobile App",
