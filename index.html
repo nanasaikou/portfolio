@@ -26,6 +26,7 @@
           <li><a href="#education">Education</a></li>
           <li><a href="#experience">Experience</a></li>
           <li><a href="#activities">Activities</a></li>
+          <li><a href="#testimonials">Testimonials</a></li>
           <li><a href="#contact">Contact</a></li>
         </ul>
         <button class="theme-btn" id="themeBtn" aria-label="Toggle dark mode">◐</button>
@@ -78,8 +79,28 @@
       <div class="activities-grid" id="activitiesGrid"></div>
     </section>
 
+    <section id="testimonials" class="section reveal">
+      <h2><span class="mono num">07.</span> Testimonials</h2>
+      <p class="contact-intro">Worked with me, studied with me or been taught by me? I'd love to hear from you. New testimonials appear here once I've approved them.</p>
+      <div class="testimonials-grid" id="testimonialsGrid" aria-live="polite">
+        <p class="form-note" id="testimonialsStatus">Loading testimonials…</p>
+      </div>
+
+      <form class="contact-form testimonial-form" id="testimonialForm" novalidate>
+        <h3>Leave a testimonial</h3>
+        <div class="row">
+          <label>Name<input name="name" maxlength="60" required autocomplete="name" /></label>
+          <label><span>How do you know me? <span class="optional">(optional)</span></span><input name="role" maxlength="80" placeholder="e.g. Classmate at Temasek Polytechnic" /></label>
+        </div>
+        <label>Testimonial<textarea name="message" rows="4" minlength="10" maxlength="600" required></textarea></label>
+        <label class="hp" aria-hidden="true">Leave this empty<input name="website" tabindex="-1" autocomplete="off" /></label>
+        <button class="btn primary" type="submit">Submit testimonial</button>
+        <p class="form-note" id="testimonialNote" role="status"></p>
+      </form>
+    </section>
+
     <section id="contact" class="section reveal contact">
-      <h2><span class="mono num">07.</span> Contact Me</h2>
+      <h2><span class="mono num">08.</span> Contact Me</h2>
       <p id="contactIntro" class="contact-intro"></p>
       <div class="socials" id="socials"></div>
     </section>
@@ -91,5 +112,6 @@
 
   <script src="data.js"></script>
   <script src="script.js"></script>
+  <script type="module" src="testimonials.js"></script>
 </body>
 </html>
