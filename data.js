@@ -72,7 +72,7 @@ const PORTFOLIO = {
       tags: ["Flutter", "Dart", "Mobile Development", "2026"],
       repo: "",
       live: "",
-      images: ["images/skillup-auth.jpg"],
+      images: ["images/skillup-home.jpg", "images/skillup-chat-orders.jpg", "images/skillup-auth.jpg"],
     },
     {
       title: "Collaborative Anime List",
