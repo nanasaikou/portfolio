@@ -50,12 +50,14 @@
     .map(
       (p) => `<article class="card project">
         ${projectMedia(p)}
-        <h3>${esc(p.title)}</h3>
-        <p>${esc(p.description)}</p>
-        ${tags(p.tags)}
-        <div class="links">
-          ${p.repo ? `<a href="${esc(p.repo)}" target="_blank" rel="noopener">GitHub ↗</a>` : ""}
-          ${p.live ? `<a href="${esc(p.live)}" target="_blank" rel="noopener">Live demo ↗</a>` : ""}
+        <div class="project-body">
+          <h3>${esc(p.title)}</h3>
+          <p>${esc(p.description)}</p>
+          ${tags(p.tags)}
+          <div class="links">
+            ${p.repo ? `<a href="${esc(p.repo)}" target="_blank" rel="noopener">GitHub ↗</a>` : ""}
+            ${p.live ? `<a href="${esc(p.live)}" target="_blank" rel="noopener">Live demo ↗</a>` : ""}
+          </div>
         </div>
       </article>`
     )

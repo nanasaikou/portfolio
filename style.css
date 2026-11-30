@@ -146,6 +146,24 @@ h2::after { content: ""; flex: 1; height: 1px; background: var(--border); max-wi
 }
 .project p { color: var(--muted); margin: 0 0 18px; flex: 1; font-size: .95rem; }
 .project .links { display: flex; gap: 16px; margin-top: 18px; font-weight: 600; font-size: .92rem; }
+.project-body { display: flex; flex-direction: column; flex: 1; }
+
+/* Wide screens: one project per row, large screenshot beside the text, alternating sides */
+@media (min-width: 821px) {
+  .projects-grid { grid-template-columns: 1fr; gap: 32px; }
+  .project {
+    display: grid; grid-template-columns: minmax(0, 1.7fr) minmax(0, 1fr);
+    gap: 32px; align-items: center; padding: 20px;
+  }
+  .project:hover { transform: translateY(-3px); }
+  .project:nth-child(even) { grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); }
+  .project:nth-child(even) .project-media { order: 2; }
+  .project-media { margin: 0; }
+  .media-main, .project-media.placeholder { border-radius: 10px; }
+  .project h3 { font-size: 1.35rem; }
+  .project p { flex: 0; }
+  .thumb { width: 76px; }
+}
 
 /* Timeline */
 .timeline { list-style: none; margin: 0; padding: 0 0 0 24px; border-left: 2px solid var(--border); }
